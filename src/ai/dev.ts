@@ -1,1 +1,6 @@
-// Flows will be imported for their side effects in this file.
+import { config } from 'dotenv';
+config();
+
+import '@/ai/flows/validate-credentials.ts';
+import '@/ai/flows/aggregate-data.ts';
+import '@/ai/flows/generate-report.ts';
